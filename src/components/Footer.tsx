@@ -58,7 +58,7 @@ export default function Footer() {
             <ul className="footer-contact-list">
               <li>
                 <MapPin size={16} className="contact-icon text-gradient" />
-                <span>Bezons (95870), Val-d'Oise, France</span>
+                <span>Soisy-sous-Montmorency (95230), Val-d'Oise, France</span>
               </li>
               <li>
                 <Mail size={16} className="contact-icon text-gradient" />

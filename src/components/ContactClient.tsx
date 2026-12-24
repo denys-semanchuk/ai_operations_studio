@@ -392,7 +392,7 @@ export default function ContactClient() {
               <div className="ct-footer-items">
                 <div className="ct-footer-item">
                   <MapPin size={12} />
-                  <span>Bezons (95870), Val-d&apos;Oise</span>
+                  <span>Soisy-sous-Montmorency (95230), Val-d&apos;Oise</span>
                 </div>
                 <div className="ct-footer-item">
                   <Mail size={12} />

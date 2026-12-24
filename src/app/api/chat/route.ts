@@ -11,7 +11,7 @@ const SYSTEM_PROMPT = `Tu es l'assistant IA d'AI Operations Studio, une entrepri
 
 Informations clés :
 - Fondateur : Denys Semanchuk
-- Localisation : Bezons, Île-de-France
+- Localisation : Soisy-sous-Montmorency, Île-de-France
 - Cible : agences immobilières indépendantes de 3 à 15 agents en Île-de-France
 - Offre unique, le Système Lead → Mandat (détail sur /systeme) :
   • Mise en place — à partir de 2 500 €, une fois : site agence rapide pensé pour Google avec annonces importées automatiquement, toutes les demandes (site, portails) au même endroit, réponse automatique en quelques minutes (SMS, WhatsApp, e-mail), tri vendeur/acheteur/curieux, rendez-vous d'estimation dans l'agenda de l'agent, relances automatiques jusqu'au mandat
