@@ -41,21 +41,21 @@ export default function HomeClient() {
   const statCards = [
     {
       icon: <Clock className="stat-icon text-gradient" size={32} />,
-      value: "10 à 20h",
-      label: "Temps gagné par semaine",
-      desc: "Libérez vos agents des tâches répétitives pour qu'ils se concentrent sur la vente.",
+      value: "30 min",
+      label: "Audit gratuit",
+      desc: "On regarde ensemble où votre agence perd du temps et des demandes.",
     },
     {
       icon: <Zap className="stat-icon text-gradient" size={32} />,
-      value: "< 5 min",
-      label: "Temps de réponse initial",
-      desc: "Qualifiez vos leads 24h/24, 7j/7, dès qu'ils soumettent une demande.",
+      value: "24h/24",
+      label: "Réponse automatique",
+      desc: "Chaque demande reçoit une réponse, même le soir et le week-end.",
     },
     {
       icon: <TrendingUp className="stat-icon text-gradient" size={32} />,
-      value: "+30%",
-      label: "Taux de conversion lead",
-      desc: "Ne perdez plus aucun contact grâce aux relances automatisées intelligentes.",
+      value: "2 à 4 sem.",
+      label: "Mise en place",
+      desc: "Le système est installé sur vos outils et votre équipe est formée.",
     },
   ];
 
@@ -138,7 +138,7 @@ export default function HomeClient() {
             "Sans engagement",
             "Réponse sous 24h",
             "Formation incluse",
-            "ROI dès le 1er mois",
+            "Support 14 jours",
           ].map((t) => (
             <span key={t} className="trust-pill">
               <CheckCircle size={12} className="trust-check" />
@@ -150,7 +150,7 @@ export default function HomeClient() {
 
       {/* Partners Marquee */}
       <div className="partners-marquee-section">
-        <p className="marquee-title">PROFILS D&apos;AGENCES ACCOMPAGNÉS :</p>
+        <p className="marquee-title">CONÇU POUR :</p>
         <div className="marquee-container glass">
           <div className="marquee-track">
             {/* First cycle */}
@@ -231,8 +231,8 @@ export default function HomeClient() {
             <ParallaxItem offset={18} className="how-step-icon-wrap">
               <TrendingUp size={28} className="text-gradient" />
             </ParallaxItem>
-            <h3 className="how-step-title">ROI · dès le 1er mois</h3>
-            <p className="how-step-desc">Formation de votre équipe incluse. Support 14 jours post-lancement. Résultats mesurables dès la première semaine.</p>
+            <h3 className="how-step-title">Formation et suivi</h3>
+            <p className="how-step-desc">Formation de votre équipe incluse. Support 14 jours post-lancement. On mesure les résultats avec vous.</p>
           </div>
         </div>
       </m.section>
@@ -335,7 +335,7 @@ export default function HomeClient() {
           <div className="cta-banner-content">
             <div className="cta-slots-row">
               <span className="cta-slot-dot" />
-              <span className="cta-slots-text">3 créneaux disponibles cette semaine</span>
+              <span className="cta-slots-text">Réponse sous 24h</span>
             </div>
             <h2 className="cta-banner-title font-primary">
               Audit opérationnel gratuit de 30 minutes

@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import ContactClient from "@/components/ContactClient";
 
 const title = "Contact & Audit Gratuit | AI Operations Studio";
-const description = "Planifiez un audit gratuit de 30 minutes de vos processus immobiliers à Soisy-sous-Montmorency. Découvrez comment intégrer des agents d'intelligence artificielle.";
+const description = "Planifiez un audit gratuit de 30 minutes des processus de votre agence immobilière, partout en France. Découvrez comment intégrer des agents d'intelligence artificielle.";
 
 export const metadata: Metadata = {
   title,

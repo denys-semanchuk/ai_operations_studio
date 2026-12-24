@@ -4,20 +4,54 @@ export interface BlogPost {
   excerpt: string;
   tag: "Tutoriel" | "Étude de cas" | "Comparatif";
   readTime: string;
+  /** Date de mise en ligne affichée, et la même au format ISO pour Google. */
   date: string;
+  dateIso: string;
   comingSoon: boolean;
   body?: string[];
 }
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "choisir-crm-agence-immobiliere",
+    title: "Airtable, Notion ou HubSpot : quel CRM pour une petite agence immobilière ?",
+    excerpt:
+      "Trois outils souvent cités, trois usages différents. Ce que chacun fait bien, ses limites, son prix, et comment choisir quand on est de 3 à 15 agents.",
+    tag: "Comparatif",
+    readTime: "3 min",
+    date: "24 décembre 2026",
+    dateIso: "2026-12-24",
+    comingSoon: false,
+    body: [
+      "Beaucoup de petites agences suivent encore leurs contacts dans une boîte mail, un carnet ou un tableur. Ça marche jusqu'au jour où un vendeur n'est pas rappelé. Airtable, Notion et HubSpot reviennent souvent quand on cherche mieux, mais ils ne font pas le même travail.",
+      "## Avant de choisir : gardez votre logiciel de transaction",
+      "Si votre agence a déjà un logiciel immobilier pour les mandats, les annonces et les portails, gardez-le. Aucun des trois outils de cet article ne le remplace : ils ne diffusent pas vos annonces et ne tiennent pas votre registre des mandats. Ils servent à suivre les demandes et les relances.",
+      "## HubSpot : un vrai CRM, prêt à l'emploi",
+      "HubSpot est le seul des trois pensé comme un CRM dès le départ. Les fiches contacts, les tâches et les étapes de vente sont déjà là. La version gratuite n'a pas de limite de durée, mais elle s'arrête à 2 utilisateurs et 1 000 contacts. À partir de 3 personnes, il faut passer à une version payante, facturée par utilisateur.",
+      "Son point faible pour une agence : par défaut, il range tout en contacts, entreprises et transactions. Il faut l'adapter pour suivre des biens, des mandats et des visites.",
+      "## Airtable : une base à votre façon de travailler",
+      "Airtable ressemble à un tableur, mais chaque ligne est une fiche reliée aux autres : un vendeur à son bien, un bien à ses visites, un acheteur à ses critères. C'est le plus souple des trois, et il se connecte à n8n pour les réponses et les relances automatiques.",
+      "La version gratuite accepte 5 personnes qui modifient et 1 000 fiches par base. Si vous enregistrez chaque demande, ça se remplit vite. La formule Team passe à 50 000 fiches et coûte 20 $ par personne et par mois en paiement annuel. En contrepartie, rien n'est prêt au départ : il faut construire la base.",
+      "## Notion : très bien pour l'équipe, moins pour les relances",
+      "Notion est d'abord un espace de documents : procédures, modèles d'e-mails, comptes rendus. On peut y créer un tableau de contacts, et ça suffit à une équipe qui reçoit peu de demandes. Les formules payantes commencent à 10 $ par personne et par mois.",
+      "Quand les demandes arrivent de plusieurs portails et qu'il faut relancer à date fixe, on en atteint vite les limites. Mieux vaut le garder pour les documents, à côté d'un CRM.",
+      "## Comment choisir",
+      "Vous êtes 1 ou 2 et vous voulez commencer cette semaine : HubSpot gratuit. Vous êtes de 3 à 15, vos demandes viennent de plusieurs endroits et vous voulez des relances automatiques : Airtable, relié à vos formulaires. Vous voulez surtout ranger vos procédures : Notion.",
+      "Le plus important reste l'usage. Un outil simple que toute l'équipe ouvre chaque matin vaut mieux qu'un outil complet que personne ne remplit.",
+      "## Et les données de vos clients ?",
+      "Les trois éditeurs sont américains. Avant d'y mettre des contacts, regardez où les données sont hébergées et signez l'accord de traitement des données. N'y stockez pas de pièces sensibles, comme les avis d'imposition ou les pièces d'identité. Le RGPD s'applique aussi à une agence de trois personnes.",
+      "Prix et limites relevés en décembre 2026. Ils changent souvent : vérifiez-les sur le site de chaque éditeur avant de vous engager.",
+    ],
+  },
+  {
     slug: "automatiser-qualification-leads-immobilier",
     title: "5 étapes pour automatiser la qualification de vos leads immobiliers avec n8n",
     excerpt:
-      "Un prospect non rappelé dans les 15 premières minutes a beaucoup plus de chances de choisir une autre agence. Voici comment configurer un workflow n8n qui qualifie, répond et injecte en CRM sans intervention humaine.",
+      "Un prospect qui attend sa réponse contacte souvent une autre agence. Voici comment configurer un workflow n8n qui qualifie, répond et injecte en CRM sans intervention humaine.",
     tag: "Tutoriel",
-    readTime: "8 min",
-    date: "12 juin 2025",
+    readTime: "2 min",
+    date: "2 juillet 2026",
+    dateIso: "2026-07-02",
     comingSoon: false,
     body: [
       "La plupart des agences immobilières perdent des mandats non pas faute de biens à proposer, mais faute de rapidité de réponse. Un formulaire de contact rempli un samedi soir, un message WhatsApp envoyé pendant que l'agent est en visite, un lead Facebook capté à 22h : dans l'immobilier, le premier qui répond avec une question pertinente est souvent celui qui décroche le rendez-vous.",
@@ -42,9 +76,10 @@ export const blogPosts: BlogPost[] = [
     title: "Comment estimer le ROI de l'automatisation IA pour une petite agence immobilière",
     excerpt:
       "Avant d'investir dans l'automatisation, il faut savoir sur quoi elle agit réellement : temps administratif, délai de réponse, taux de transformation. Voici la méthode pour construire votre propre estimation, avec vos vrais chiffres.",
-    tag: "Étude de cas",
-    readTime: "6 min",
-    date: "28 mai 2025",
+    tag: "Tutoriel",
+    readTime: "2 min",
+    date: "2 juillet 2026",
+    dateIso: "2026-07-02",
     comingSoon: false,
     body: [
       "Beaucoup d'agences hésitent à automatiser leurs process parce que le retour sur investissement leur semble flou ou surestimé par les prestataires du secteur. C'est une réserve saine : mieux vaut une estimation prudente basée sur vos propres chiffres qu'une promesse marketing générique.",
@@ -55,7 +90,7 @@ export const blogPosts: BlogPost[] = [
       "## 2. Isoler ce qui est réellement automatisable",
       "Toutes les tâches ne se valent pas. Répondre à une question de FAQ ou qualifier un premier contact est hautement automatisable. Négocier un mandat ou rassurer un vendeur hésitant ne l'est pas — et ne doit pas l'être. Une estimation de ROI honnête sépare clairement les deux catégories plutôt que de prétendre tout automatiser.",
       "## 3. Relier délai de réponse et taux de transformation",
-      "C'est le levier le plus difficile à chiffrer précisément, car il dépend de votre marché local. Mais le principe reste constant dans l'immobilier : un prospect qui reçoit une réponse pertinente en quelques minutes a statistiquement plus de chances de rester engagé qu'un prospect qui attend plusieurs heures. Pour construire une estimation prudente, on part généralement d'une hypothèse basse (quelques points de conversion supplémentaires), pas d'un chiffre choc.",
+      "C'est le levier le plus difficile à chiffrer précisément, car il dépend de votre marché local. Mais le principe reste constant dans l'immobilier : un prospect qui reçoit une réponse pertinente en quelques minutes a plus de chances de rester engagé qu'un prospect qui attend plusieurs heures. Pour construire une estimation prudente, on part généralement d'une hypothèse basse (quelques points de conversion supplémentaires), pas d'un chiffre choc.",
       "## 4. Construire une estimation avec vos données, pas des moyennes sectorielles",
       "Notre simulateur ROI permet de faire ce calcul avec vos propres paramètres (nombre d'agents, heures actuellement consacrées aux tâches répétitives, taux horaire, volume de leads mensuels). Le résultat reste une estimation indicative — nous le précisons directement dans l'outil — mais elle a l'avantage d'être construite sur votre activité réelle plutôt que sur une moyenne nationale qui ne veut pas dire grand-chose pour une agence de 2 ou 3 personnes.",
       "## Ce qu'on mesure ensuite, une fois en place",
@@ -68,8 +103,9 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "WhatsApp est devenu le canal de contact préféré des prospects immobiliers, mais rares sont les agences qui le relient à leur CRM. Voici les briques techniques nécessaires pour faire le pont, sans dépendre d'un développeur permanent.",
     tag: "Tutoriel",
-    readTime: "10 min",
-    date: "14 mai 2025",
+    readTime: "2 min",
+    date: "2 juillet 2026",
+    dateIso: "2026-07-02",
     comingSoon: false,
     body: [
       "Pour une agence immobilière indépendante, WhatsApp Business est souvent le canal où arrivent le plus de messages entrants — et le moins bien suivi. Contrairement à un formulaire de site, un message WhatsApp n'atterrit dans aucun CRM par défaut : il reste dans l'application, sans trace structurée, et dépend entièrement de la mémoire de l'agent qui l'a reçu.",
@@ -86,16 +122,6 @@ export const blogPosts: BlogPost[] = [
       "## Mise en place",
       "La configuration initiale (compte API WhatsApp Business, structure Airtable, workflow n8n) demande une phase de paramétrage technique. C'est précisément ce que nous prenons en charge lors de l'intégration : vous n'avez pas besoin de compétences techniques préalables, seulement de votre numéro WhatsApp Business existant et de votre façon actuelle de qualifier un prospect.",
     ],
-  },
-  {
-    slug: "choisir-crm-agence-immobiliere-2025",
-    title: "Airtable vs Notion vs HubSpot : quel CRM choisir pour votre agence en 2025 ?",
-    excerpt:
-      "Comparatif complet des trois solutions les plus utilisées par les petites agences immobilières françaises. Critères : coût, automatisation, facilité d'adoption.",
-    tag: "Comparatif",
-    readTime: "7 min",
-    date: "À venir",
-    comingSoon: true,
   },
 ];
 

@@ -192,7 +192,7 @@ export default function RoiCalculator() {
               </svg>
               <div className="gauge-content">
                 <span className="gauge-number">65%</span>
-                <span className="gauge-label">de tâches qualifiées automatisées</span>
+                <span className="gauge-label">des tâches automatisées (hypothèse)</span>
               </div>
             </div>
           </div>
@@ -276,7 +276,7 @@ export default function RoiCalculator() {
             <div className="annual-total-label">Total économies de temps cumulées / an :</div>
             <div className="annual-total-value">{annualSavings.toLocaleString()} €</div>
             <p className="summary-footnote">
-              *Estimation indicative, non contractuelle — basée sur {hoursSavedPerWeek} heures libérées par semaine (soit {percentageFreeTime}% du temps de travail global de vos agents sur la pige) et une hypothèse de gain de conversion de 4% sur {leads} leads mensuels. Les résultats réels dépendent de votre activité et sont mesurés avec vous lors de l&apos;audit.
+              *Estimation indicative, non contractuelle — basée sur {hoursSavedPerWeek} heures libérées par semaine (soit {percentageFreeTime}% du temps de travail global de vos agents sur la pige) et trois hypothèses : 65% des tâches répétitives automatisées, 4% de conversion en plus sur {leads} leads mensuels, 6 000 € d&apos;honoraires par vente. Les résultats réels dépendent de votre activité et sont mesurés avec vous lors de l&apos;audit.
             </p>
           </div>
 

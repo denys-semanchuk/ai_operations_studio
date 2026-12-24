@@ -24,7 +24,7 @@ export default function AboutClient() {
       name: "Node.js",
       desc: "Développement d'APIs et de microservices robustes pour connecter vos systèmes.",
       caseTitle: "Passerelle API Immobilière Custom",
-      caseDesc: "Développement d'un service intermédiaire Node.js permettant de brancher n'importe quel portail immobilier fermé directement aux outils de base de données internes de nos clients.",
+      caseDesc: "Développement d'un service intermédiaire Node.js permettant de brancher n'importe quel portail immobilier fermé directement aux outils de base de données internes de l'agence.",
     },
     {
       id: "llm",
@@ -201,7 +201,7 @@ Leads (Table)
           <h3 className="panel-title text-gradient-accent">Notre Vision à 5 Ans</h3>
           <div className="vision-text">
             <p>
-              Notre objectif immédiat est d'accompagner nos 3 premiers clients locaux à Soisy-sous-Montmorency et en Île-de-France pour créer des études de cas incontournables.
+              Notre objectif immédiat est d'accompagner des agences indépendantes partout en France et de mesurer les résultats avec elles. Projet déjà livré : le nouveau site de Loger 9, à Bagnolet, en ligne en 2 semaines.
             </p>
             <p>
               À long terme, nous standardisons nos scripts et nos modèles d'automatisation (SOPs) afin de devenir l'opérateur de référence en intégration IA pour les réseaux immobiliers nationaux et européens.

@@ -524,7 +524,7 @@ export default function SystemeClient() {
           <div className={s.heroCopy}>
             <p className={s.audience}>
               <span className={s.pin} aria-hidden="true" />
-              Agences immobilières d&apos;Île-de-France, de 3 à 15 agents
+              Agences immobilières de 3 à 15 agents, partout en France
             </p>
             <h1 className={s.h1}>Vos demandes deviennent des mandats.</h1>
             <p className={s.lede}>
@@ -708,7 +708,7 @@ export default function SystemeClient() {
           </div>
           <dl className={s.faq}>
             {[
-              ["À qui s'adresse ce système ?", "Aux agences immobilières d'Île-de-France, de 3 à 15 agents, qui reçoivent des demandes par leur site et les portails."],
+              ["À qui s'adresse ce système ?", "Aux agences immobilières de 3 à 15 agents, partout en France, qui reçoivent des demandes par leur site et les portails."],
               ["Que contient l'audit gratuit ?", "Un appel de 20 minutes, puis un point chiffré : votre temps de réponse, les demandes restées sans suite et les mandats manqués."],
               ["D'où viennent les demandes ?", "De votre site et des portails. Elles arrivent toutes au même endroit, avec un statut pour chacune."],
               ["Que se passe-t-il chaque mois ?", "Le système tourne et je l'améliore : nouvelles automatisations, référencement local et un rapport avec vos demandes, rendez-vous, mandats et temps de réponse."],

@@ -27,7 +27,7 @@ export default function StickyConversionBar() {
           <Zap size={15} className="scb-zap" />
           <span className="scb-text">
             <strong>Audit IA gratuit · 30 min</strong>
-            <span className="scb-sub">3 créneaux disponibles cette semaine</span>
+            <span className="scb-sub">Sans engagement, réponse sous 24h</span>
           </span>
         </div>
         <div className="scb-right">
