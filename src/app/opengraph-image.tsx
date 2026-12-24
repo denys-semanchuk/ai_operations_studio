@@ -82,6 +82,8 @@ export default function OGImage() {
         {/* Title */}
         <div
           style={{
+            display: "flex",
+            gap: "14px",
             fontSize: "64px",
             fontWeight: 800,
             color: "white",
@@ -92,7 +94,7 @@ export default function OGImage() {
             marginBottom: "24px",
           }}
         >
-          AI Operations{" "}
+          <span>AI Operations</span>
           <span style={{ color: "#0ea5e9" }}>Studio</span>
         </div>
 
@@ -102,7 +104,7 @@ export default function OGImage() {
             fontSize: "26px",
             color: "#94a3b8",
             textAlign: "center",
-            maxWidth: "700px",
+            maxWidth: "900px",
             lineHeight: 1.5,
             marginBottom: "48px",
           }}
