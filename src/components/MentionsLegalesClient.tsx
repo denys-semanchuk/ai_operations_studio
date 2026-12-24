@@ -3,7 +3,7 @@ export default function MentionsLegalesClient() {
     <div className="page-wrapper container">
       <div className="ml-wrapper">
         <h1 className="ml-title font-primary">Mentions Légales</h1>
-        <p className="ml-updated">Dernière mise à jour : juin 2025</p>
+        <p className="ml-updated">Dernière mise à jour : décembre 2026</p>
 
         <section className="ml-section">
           <h2>1. Éditeur du site</h2>
@@ -12,7 +12,7 @@ export default function MentionsLegalesClient() {
             <li><strong>Dénomination :</strong> AI Operations Studio</li>
             <li><strong>Forme juridique :</strong> Micro-entreprise — Franchise en base de TVA (article 293 B du CGI)</li>
             <li><strong>N° SIRET :</strong> 102 722 956 00012</li>
-            <li><strong>Siège social :</strong> Bezons, 95870 Val-d'Oise, France</li>
+            <li><strong>Siège social :</strong> Soisy-sous-Montmorency, 95230 Val-d'Oise, France</li>
             <li><strong>Email :</strong> <a href="mailto:denys@ai-operations.studio">denys@ai-operations.studio</a></li>
           </ul>
         </section>

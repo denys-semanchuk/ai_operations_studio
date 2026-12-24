@@ -7,7 +7,7 @@ const description = "Découvrez notre expertise en intégration d'intelligence a
 export const metadata: Metadata = {
   title,
   description,
-  keywords: ["à propos", "Denys Semanchuk", "Bezons", "expertise technique IA", "developpeur Next.js"],
+  keywords: ["à propos", "Denys Semanchuk", "Soisy-sous-Montmorency", "expertise technique IA", "developpeur Next.js"],
   alternates: { canonical: "/a-propos" },
   openGraph: { title, description, url: "/a-propos" },
   twitter: { title, description },
