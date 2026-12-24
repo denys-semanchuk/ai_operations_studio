@@ -40,7 +40,7 @@ export default async function BlogPostPage({
     "@type": "Article",
     headline: post.title,
     description: post.excerpt,
-    datePublished: post.date,
+    datePublished: post.dateIso,
     author: { "@type": "Person", name: "Denys Semanchuk" },
     publisher: { "@type": "Organization", name: "AI Operations Studio" },
     mainEntityOfPage: `https://www.ai-operations.studio/blog/${post.slug}`,
