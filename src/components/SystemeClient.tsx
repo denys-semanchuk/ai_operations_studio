@@ -713,7 +713,7 @@ export default function SystemeClient() {
               ["D'où viennent les demandes ?", "De votre site et des portails. Elles arrivent toutes au même endroit, avec un statut pour chacune."],
               ["Que se passe-t-il chaque mois ?", "Le système tourne et je l'améliore : nouvelles automatisations, référencement local et un rapport avec vos demandes, rendez-vous, mandats et temps de réponse."],
               ["Les prix incluent-ils la TVA ?", "TVA non applicable, art. 293 B du CGI : le prix affiché est le prix payé."],
-              ["Qui s'occupe de mon agence ?", "Moi, Denys Semanchuk, fondateur d'AI Operations Studio, basé à Bezons (Val-d'Oise). Un seul interlocuteur du premier appel au suivi mensuel."],
+              ["Qui s'occupe de mon agence ?", "Moi, Denys Semanchuk, fondateur d'AI Operations Studio, basé à Soisy-sous-Montmorency (Val-d'Oise). Un seul interlocuteur du premier appel au suivi mensuel."],
             ].map(([q, a]) => (
               <div key={q}>
                 <dt>{q}</dt>

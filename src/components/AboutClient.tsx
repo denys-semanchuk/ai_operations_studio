@@ -201,7 +201,7 @@ Leads (Table)
           <h3 className="panel-title text-gradient-accent">Notre Vision à 5 Ans</h3>
           <div className="vision-text">
             <p>
-              Notre objectif immédiat est d'accompagner nos 3 premiers clients locaux à Bezons et en Île-de-France pour créer des études de cas incontournables.
+              Notre objectif immédiat est d'accompagner nos 3 premiers clients locaux à Soisy-sous-Montmorency et en Île-de-France pour créer des études de cas incontournables.
             </p>
             <p>
               À long terme, nous standardisons nos scripts et nos modèles d'automatisation (SOPs) afin de devenir l'opérateur de référence en intégration IA pour les réseaux immobiliers nationaux et européens.
