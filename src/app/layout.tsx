@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     siteName: "AI Operations Studio",
     title: "AI Operations Studio | Intégration IA pour l'Immobilier",
-    description: "Automatisez vos opérations immobilières grâce aux agents IA autonomes. Gagnez 10 à 20h par semaine.",
+    description: "Automatisez vos opérations immobilières grâce aux agents IA autonomes : réponse automatique, tri des demandes, relances.",
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
   },
   twitter: {
@@ -125,7 +125,7 @@ const jsonLdFaq = {
       name: "Quel est le retour sur investissement ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Nos clients gagnent en moyenne 10 à 20 heures par semaine et constatent une augmentation de 25 à 40% de leur taux de conversion dès le premier mois.",
+        text: "Il dépend de votre agence : nombre de demandes, délai de réponse, honoraires. Nous le calculons avec vos chiffres pendant l'audit gratuit, puis nous mesurons les résultats avec vous.",
       },
     },
     {

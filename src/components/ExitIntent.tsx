@@ -84,8 +84,8 @@ export default function ExitIntent() {
             </h2>
 
             <p className="exit-desc">
-              En moyenne, 67% des prospects immobiliers choisissent l'agence qui répond
-              en premier. Nos clients répondent en moins de 5 minutes — 24h/24.
+              Un vendeur contacte souvent plusieurs agences. Avec le système, chaque demande
+              reçoit une réponse automatique, même le soir et le week-end.
             </p>
 
             <div className="exit-stats">

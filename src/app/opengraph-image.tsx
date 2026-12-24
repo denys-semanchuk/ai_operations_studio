@@ -107,7 +107,7 @@ export default function OGImage() {
             marginBottom: "48px",
           }}
         >
-          Qualifiez vos leads automatiquement · Gagnez 10 à 20h/semaine
+          Chaque demande reçoit une réponse. Chaque vendeur est relancé.
         </div>
 
         {/* Stats row */}
@@ -118,9 +118,9 @@ export default function OGImage() {
           }}
         >
           {[
-            { value: "< 5 min", label: "Réponse prospect" },
-            { value: "+30%", label: "Taux de conversion" },
-            { value: "10-20h", label: "Gagné par semaine" },
+            { value: "2 sem.", label: "Site Loger 9 en ligne" },
+            { value: "48", label: "Annonces importées" },
+            { value: "99/100", label: "PageSpeed mobile" },
           ].map((s) => (
             <div
               key={s.value}

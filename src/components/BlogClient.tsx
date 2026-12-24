@@ -39,7 +39,7 @@ export default function BlogClient() {
         </h1>
         <p className="blog-subtitle">
           Guides pratiques, études de cas et stratégies concrètes pour automatiser
-          vos opérations et récupérer 10 à 20 heures par semaine.
+          vos opérations et passer moins de temps sur les tâches répétitives.
         </p>
       </m.div>
 

@@ -50,7 +50,7 @@ export default function ContactClient() {
   const timeSlots = [
     { time: "10:00", status: "disponible" },
     { time: "11:30", status: "disponible" },
-    { time: "14:00", status: "occupé" },
+    { time: "14:00", status: "disponible" },
     { time: "15:30", status: "disponible" },
   ];
 
@@ -302,7 +302,7 @@ export default function ContactClient() {
                           <button
                             key={slot.time}
                             type="button"
-                            onClick={() => selectBookingSlot(bookedDay || "Lundi 29 Juin", slot.time, "disponible", slot.status)}
+                            onClick={() => selectBookingSlot(bookedDay || bookingDates[0].name, slot.time, "disponible", slot.status)}
                             className={`ct-time-btn ${bookedTime === slot.time ? "active" : ""} ${slot.status === "occupé" ? "busy" : ""}`}
                             disabled={slot.status === "occupé"}
                           >

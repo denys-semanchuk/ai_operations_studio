@@ -4,7 +4,7 @@
 
 AI Operations Studio automatise la qualification des leads immobiliers, la prise de rendez-vous et la synchronisation CRM grâce à des agents IA autonomes (n8n, Claude AI, Airtable, Notion, WhatsApp Business). Les clients types sont des agences immobilières indépendantes, réseaux de mandataires, agences multi-sites, chasseurs immobiliers, gestionnaires locatifs et syndics de copropriété en Île-de-France.
 
-Résultats mesurés chez les clients : 10 à 20 heures libérées par semaine, temps de première réponse à un lead inférieur à 5 minutes, hausse de 25 à 40% du taux de conversion lead → visite dès le premier mois.
+Projet livré : Loger 9, agence immobilière à Bagnolet (93). Nouveau site en ligne en 2 semaines, 48 annonces importées au lancement sans ressaisie, note PageSpeed mobile 99/100 (octobre 2026). Le gain de temps et le retour sur investissement se calculent avec les chiffres de chaque agence, pendant l'audit gratuit.
 
 ## Offres
 
