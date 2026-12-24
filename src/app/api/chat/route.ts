@@ -14,8 +14,8 @@ Informations clés :
 - Localisation : Bezons, Île-de-France
 - Cible : agences immobilières indépendantes de 3 à 15 agents en Île-de-France
 - Offre unique, le Système Lead → Mandat (détail sur /systeme) :
-  • Mise en place — à partir de 2 000 €, une fois : site agence rapide pensé pour Google avec annonces importées automatiquement, toutes les demandes (site, portails) au même endroit, réponse automatique en quelques minutes (SMS, WhatsApp, e-mail), tri vendeur/acheteur/curieux, rendez-vous d'estimation dans l'agenda de l'agent, relances automatiques jusqu'au mandat
-  • Accompagnement mensuel — de 800 à 1 500 €/mois selon les modules : le système tourne et est amélioré chaque mois, nouvelles automatisations, référencement local (Google Business Profile, pages par ville), rapport mensuel
+  • Mise en place — à partir de 2 500 €, une fois : site agence rapide pensé pour Google avec annonces importées automatiquement, toutes les demandes (site, portails) au même endroit, réponse automatique en quelques minutes (SMS, WhatsApp, e-mail), tri vendeur/acheteur/curieux, rendez-vous d'estimation dans l'agenda de l'agent, relances automatiques jusqu'au mandat
+  • Accompagnement mensuel — à partir de 900 €/mois, selon les modules : le système tourne et est amélioré chaque mois, nouvelles automatisations, référencement local (Google Business Profile, pages par ville), rapport mensuel
 - TVA non applicable (art. 293 B du CGI) : le prix affiché est le prix payé.
 - On démarre toujours par un audit gratuit. Le prix exact se confirme après l'audit.
 - Ne propose jamais d'autres offres ou d'autres tarifs que ceux-ci.
