@@ -5,7 +5,7 @@ import Link from "next/link";
 import s from "./SystemeClient.module.css";
 
 const EMAIL = "denys@ai-operations.studio";
-const SETUP_PRICE = 2000;
+const SETUP_PRICE = 2500;
 
 function Check({ accent = false }: { accent?: boolean }) {
   return (
@@ -139,8 +139,8 @@ function Calculator() {
   else monthTxt = `Soit environ ${nf1.format(perMonth)} mandat${perMonth >= 2 ? "s" : ""} par mois.`;
   const setupTxt =
     share <= 100
-      ? ` La mise en place démarre à 2 000 €, soit ${share} % des honoraires d’une seule vente.`
-      : " La mise en place démarre à 2 000 €.";
+      ? ` La mise en place démarre à 2 500 €, soit ${share} % des honoraires d’une seule vente.`
+      : " La mise en place démarre à 2 500 €.";
 
   const fields = [
     { id: "r-leads", label: "Demandes reçues par mois", hint: "Site, portails, formulaires d'estimation", min: 10, max: 300, step: 5, value: leads, set: setLeads, out: nf.format(leads) },
@@ -564,7 +564,7 @@ export default function SystemeClient() {
               <h3 className={s.planTitle}>Système Lead → Mandat</h3>
               <p className={s.price}>
                 <span>à partir de</span>
-                <b>2&nbsp;000&nbsp;€</b>
+                <b>2&nbsp;500&nbsp;€</b>
                 <span>une fois</span>
               </p>
               <ul className={s.incl}>
@@ -599,8 +599,9 @@ export default function SystemeClient() {
               </p>
               <h3 className={s.planTitle}>Accompagnement mensuel</h3>
               <p className={s.price}>
-                <b>800–1&nbsp;500&nbsp;€</b>
-                <span>par mois, selon les modules</span>
+                <span>à partir de</span>
+                <b>900&nbsp;€</b>
+                <span>par mois</span>
               </p>
               <ul className={s.incl}>
                 {[
