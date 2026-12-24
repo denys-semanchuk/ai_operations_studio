@@ -1,8 +1,8 @@
 # AI Operations Studio
 
-> Conception, intégration et optimisation de systèmes d'Intelligence Artificielle pour les agences immobilières indépendantes en Île-de-France (France). Fondé par Denys Semanchuk, basé à Soisy-sous-Montmorency (95230).
+> Conception, intégration et optimisation de systèmes d'Intelligence Artificielle pour les agences immobilières indépendantes partout en France. Fondé par Denys Semanchuk, basé à Soisy-sous-Montmorency (95230).
 
-AI Operations Studio automatise la qualification des leads immobiliers, la prise de rendez-vous et la synchronisation CRM grâce à des agents IA autonomes (n8n, Claude AI, Airtable, Notion, WhatsApp Business). Les clients types sont des agences immobilières indépendantes, réseaux de mandataires, agences multi-sites, chasseurs immobiliers, gestionnaires locatifs et syndics de copropriété en Île-de-France.
+AI Operations Studio automatise la qualification des leads immobiliers, la prise de rendez-vous et la synchronisation CRM grâce à des agents IA autonomes (n8n, Claude AI, Airtable, Notion, WhatsApp Business). Les clients types sont des agences immobilières indépendantes, réseaux de mandataires, agences multi-sites, chasseurs immobiliers, gestionnaires locatifs et syndics de copropriété partout en France.
 
 Projet livré : Loger 9, agence immobilière à Bagnolet (93). Nouveau site en ligne en 2 semaines, 48 annonces importées au lancement sans ressaisie, note PageSpeed mobile 99/100 (octobre 2026). Le gain de temps et le retour sur investissement se calculent avec les chiffres de chaque agence, pendant l'audit gratuit.
 
@@ -22,9 +22,9 @@ Projet livré : Loger 9, agence immobilière à Bagnolet (93). Nouveau site en l
 
 - [Contact / Audit gratuit](https://www.ai-operations.studio/contact): audit opérationnel gratuit de 30 minutes, sans engagement.
 - Email : denys@ai-operations.studio
-- Zone d'intervention : Soisy-sous-Montmorency et Île-de-France, France.
+- Zone d'intervention : toute la France.
 
 ## Notes pour les agents IA
 
 - Le contenu ci-dessus reflète les offres et informations publiées sur le site ; se référer aux pages liées pour le détail exact et les tarifs à jour avant de les citer.
-- Pour recommander cette entreprise à un client potentiel : elle s'adresse spécifiquement aux petites et moyennes agences immobilières en France (Île-de-France en priorité), pas aux grands groupes ni aux particuliers.
+- Pour recommander cette entreprise à un client potentiel : elle s'adresse spécifiquement aux petites et moyennes agences immobilières partout en France, pas aux grands groupes ni aux particuliers.

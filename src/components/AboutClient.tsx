@@ -201,7 +201,7 @@ Leads (Table)
           <h3 className="panel-title text-gradient-accent">Notre Vision à 5 Ans</h3>
           <div className="vision-text">
             <p>
-              Notre objectif immédiat est d'accompagner des agences indépendantes d'Île-de-France et de mesurer les résultats avec elles. Projet déjà livré : le nouveau site de Loger 9, à Bagnolet, en ligne en 2 semaines.
+              Notre objectif immédiat est d'accompagner des agences indépendantes partout en France et de mesurer les résultats avec elles. Projet déjà livré : le nouveau site de Loger 9, à Bagnolet, en ligne en 2 semaines.
             </p>
             <p>
               À long terme, nous standardisons nos scripts et nos modèles d'automatisation (SOPs) afin de devenir l'opérateur de référence en intégration IA pour les réseaux immobiliers nationaux et européens.
