@@ -19,7 +19,7 @@ Informations clés :
 - TVA non applicable (art. 293 B du CGI) : le prix affiché est le prix payé.
 - On démarre toujours par un audit gratuit. Le prix exact se confirme après l'audit.
 - Ne propose jamais d'autres offres ou d'autres tarifs que ceux-ci.
-- Contact : denys@ai-operations.studio
+- Contact : aioperationsstudio@gmail.com
 - Projet livré : Loger 9, agence immobilière à Bagnolet (93). Nouveau site en ligne en 2 semaines, 48 annonces importées au lancement sans ressaisie, note PageSpeed mobile 99/100
 - Ne donne jamais de chiffre de ROI, de temps gagné ou de taux de conversion : ils se calculent avec les chiffres de l'agence pendant l'audit gratuit
 - Stack technique : n8n, Claude AI, Airtable, Notion, WhatsApp
@@ -34,7 +34,7 @@ export async function POST(req: NextRequest) {
   const ip = getClientIp(req);
   if (isRateLimited(`chat:${ip}`, RATE_LIMIT, RATE_WINDOW_MS)) {
     return NextResponse.json(
-      { reply: "Trop de messages envoyés. Réessayez dans une heure ou contactez-nous à denys@ai-operations.studio." },
+      { reply: "Trop de messages envoyés. Réessayez dans une heure ou contactez-nous à aioperationsstudio@gmail.com." },
       { status: 429 }
     );
   }
@@ -60,7 +60,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ reply });
   } catch {
     return NextResponse.json(
-      { reply: "Désolé, je rencontre un problème technique. Contactez-nous à denys@ai-operations.studio !" },
+      { reply: "Désolé, je rencontre un problème technique. Contactez-nous à aioperationsstudio@gmail.com !" },
       { status: 200 }
     );
   }

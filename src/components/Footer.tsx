@@ -62,7 +62,7 @@ export default function Footer() {
               </li>
               <li>
                 <Mail size={16} className="contact-icon text-gradient" />
-                <a href="mailto:denys@ai-operations.studio">denys@ai-operations.studio</a>
+                <a href="mailto:aioperationsstudio@gmail.com">aioperationsstudio@gmail.com</a>
               </li>
             </ul>
           </div>

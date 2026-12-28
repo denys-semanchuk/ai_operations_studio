@@ -83,7 +83,7 @@ const jsonLdLocalBusiness = {
   description:
     "Conception, intégration et optimisation de systèmes d'Intelligence Artificielle pour les agences immobilières partout en France.",
   url: "https://www.ai-operations.studio",
-  email: "denys@ai-operations.studio",
+  email: "aioperationsstudio@gmail.com",
   logo: "https://www.ai-operations.studio/brand/icon-gradient.png",
   image: "https://www.ai-operations.studio/brand/icon-gradient.png",
   address: {
