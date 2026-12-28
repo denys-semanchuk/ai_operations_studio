@@ -9,17 +9,17 @@ export default function MentionsLegalesClient() {
           <h2>1. Éditeur du site</h2>
           <p>Le site <strong>ai-operations.studio</strong> est édité par :</p>
           <ul>
-            <li><strong>Dénomination :</strong> AI Operations Studio</li>
-            <li><strong>Forme juridique :</strong> Micro-entreprise — Franchise en base de TVA (article 293 B du CGI)</li>
-            <li><strong>N° SIRET :</strong> 102 722 956 00012</li>
-            <li><strong>Siège social :</strong> Soisy-sous-Montmorency, 95230 Val-d'Oise, France</li>
+            <li><strong>Dénomination :</strong> AI Operations Studio — Denys Semanchuk EI</li>
+            <li><strong>Forme juridique :</strong> Entreprise individuelle (micro-entreprise) — Franchise en base de TVA (article 293 B du CGI)</li>
+            <li><strong>N° SIRET :</strong> 102 722 956 00020</li>
+            <li><strong>Siège social :</strong> 26 rue Carnot, 95230 Soisy-sous-Montmorency, France</li>
             <li><strong>Email :</strong> <a href="mailto:denys@ai-operations.studio">denys@ai-operations.studio</a></li>
           </ul>
         </section>
 
         <section className="ml-section">
           <h2>2. Directeur de la publication</h2>
-          <p>Denys Semanchuk, en qualité de gérant d'AI Operations Studio.</p>
+          <p>Denys Semanchuk, entrepreneur individuel.</p>
         </section>
 
         <section className="ml-section">
