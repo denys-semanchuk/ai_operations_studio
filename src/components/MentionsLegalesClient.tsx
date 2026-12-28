@@ -13,7 +13,7 @@ export default function MentionsLegalesClient() {
             <li><strong>Forme juridique :</strong> Entreprise individuelle (micro-entreprise) — Franchise en base de TVA (article 293 B du CGI)</li>
             <li><strong>N° SIRET :</strong> 102 722 956 00020</li>
             <li><strong>Siège social :</strong> 26 rue Carnot, 95230 Soisy-sous-Montmorency, France</li>
-            <li><strong>Email :</strong> <a href="mailto:denys@ai-operations.studio">denys@ai-operations.studio</a></li>
+            <li><strong>Email :</strong> <a href="mailto:aioperationsstudio@gmail.com">aioperationsstudio@gmail.com</a></li>
           </ul>
         </section>
 
@@ -52,7 +52,7 @@ export default function MentionsLegalesClient() {
           <p>
             Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés,
             vous disposez d'un droit d'accès, de rectification et de suppression de vos données en contactant :
-            <a href="mailto:denys@ai-operations.studio"> denys@ai-operations.studio</a>.
+            <a href="mailto:aioperationsstudio@gmail.com"> aioperationsstudio@gmail.com</a>.
           </p>
           <p>
             Le site utilise des cookies techniques strictement nécessaires à son fonctionnement.

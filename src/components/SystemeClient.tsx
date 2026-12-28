@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import s from "./SystemeClient.module.css";
 
-const EMAIL = "denys@ai-operations.studio";
+const EMAIL = "aioperationsstudio@gmail.com";
 const SETUP_PRICE = 2500;
 
 function Check({ accent = false }: { accent?: boolean }) {

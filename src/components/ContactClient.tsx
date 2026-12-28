@@ -226,7 +226,7 @@ export default function ContactClient() {
                 </div>
 
                 {formError && (
-                  <p className="ct-form-error">Erreur d'envoi. Écrivez directement à <a href="mailto:denys@ai-operations.studio">denys@ai-operations.studio</a></p>
+                  <p className="ct-form-error">Erreur d'envoi. Écrivez directement à <a href="mailto:aioperationsstudio@gmail.com">aioperationsstudio@gmail.com</a></p>
                 )}
                 <button type="submit" className="btn btn-primary ct-submit shine-hover" disabled={isSubmitting}>
                   <Send size={16} />
@@ -396,7 +396,7 @@ export default function ContactClient() {
                 </div>
                 <div className="ct-footer-item">
                   <Mail size={12} />
-                  <a href="mailto:denys@ai-operations.studio">denys@ai-operations.studio</a>
+                  <a href="mailto:aioperationsstudio@gmail.com">aioperationsstudio@gmail.com</a>
                 </div>
               </div>
             </div>
