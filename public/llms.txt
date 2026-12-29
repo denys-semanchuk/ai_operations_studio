@@ -8,7 +8,7 @@ Projet livré : Loger 9, agence immobilière à Bagnolet (93). Nouveau site en l
 
 ## Offres
 
-- [Système Lead → Mandat](https://www.ai-operations.studio/systeme): offre unique pour les agences immobilières indépendantes — mise en place à partir de 2 500 € (site, réponse automatique aux demandes, tri, rendez-vous d'estimation, relances jusqu'au mandat), puis accompagnement mensuel à partir de 900 €/mois. TVA non applicable, art. 293 B du CGI.
+- [Système Lead → Mandat](https://www.ai-operations.studio/systeme): offre unique pour les agences immobilières indépendantes — mise en place à partir de 2 500 € (site, réponse automatique aux demandes, tri, rendez-vous d'estimation, relances jusqu'au mandat, 10 publications pour les réseaux sociaux). Abonnement mensuel, pas obligatoire, à partir de 900 €/mois (améliorations, référencement local, 8 publications par mois : 4 vidéos courtes et 4 carrousels). TVA non applicable, art. 293 B du CGI.
 - [Simulateur de ROI](https://www.ai-operations.studio/roi): estimation personnalisée du retour sur investissement à partir des chiffres réels de l'agence.
 - [Démo interactive](https://www.ai-operations.studio/demo): reconstitution illustrative d'un workflow de qualification de lead (acheteur/locataire/vendeur).
 

@@ -9,7 +9,7 @@ const RATE_WINDOW_MS = 60 * 60 * 1000;
 
 const SERVICE_LABELS: Record<string, string> = {
   systeme: "Système Lead → Mandat (mise en place)",
-  accompagnement: "Accompagnement mensuel",
+  accompagnement: "Abonnement mensuel",
   audit: "Audit gratuit",
 };
 

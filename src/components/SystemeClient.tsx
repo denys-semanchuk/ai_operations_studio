@@ -553,7 +553,7 @@ export default function SystemeClient() {
             <h2 className={s.h2} id="h-offres">
               Les offres
             </h2>
-            <p>Je mets le système en place une fois. Ensuite, il tourne et je l&apos;améliore chaque mois.</p>
+            <p>Je mets le système en place une fois. Ensuite, si vous le voulez, je l&apos;améliore chaque mois.</p>
           </div>
           <div className={s.plans}>
             <article className={`${s.plan} ${s.planFirst}`}>
@@ -575,6 +575,7 @@ export default function SystemeClient() {
                   "Tri : vendeur, acheteur, simple curieux",
                   "Rendez-vous d'estimation pris dans l'agenda de l'agent",
                   "Relances automatiques jusqu'au mandat",
+                  "10 publications prêtes pour vos réseaux sociaux",
                 ].map((t) => (
                   <li key={t}>
                     <Check accent />
@@ -589,15 +590,15 @@ export default function SystemeClient() {
                 <path d="M4 12h15" />
                 <path d="M14 6l6 6-6 6" />
               </svg>
-              puis chaque mois
+              puis, si vous le voulez
             </div>
 
             <article className={s.plan}>
               <p className={s.when}>
                 <span className={s.bul} aria-hidden="true" />
-                Chaque mois
+                Chaque mois, pas obligatoire
               </p>
-              <h3 className={s.planTitle}>Accompagnement mensuel</h3>
+              <h3 className={s.planTitle}>Abonnement mensuel</h3>
               <p className={s.price}>
                 <span>à partir de</span>
                 <b>900&nbsp;€</b>
@@ -605,9 +606,10 @@ export default function SystemeClient() {
               </p>
               <ul className={s.incl}>
                 {[
-                  "Le système tourne et je l'améliore chaque mois",
+                  "J'améliore votre système chaque mois",
                   "Nouvelles automatisations selon vos besoins",
                   "Référencement local : Google Business Profile, pages par ville",
+                  "8 publications par mois pour vos réseaux sociaux : 4 vidéos courtes et 4 carrousels",
                   "Un rapport chaque mois",
                 ].map((t) => (
                   <li key={t}>
@@ -649,7 +651,7 @@ export default function SystemeClient() {
           <ol className={s.method}>
             <li>
               <span className={s.num}>1</span>
-              <b>Un appel de 20 minutes</b>
+              <b>Un appel de 30 minutes maximum</b>
               <p>Pour comprendre votre agence : d&apos;où viennent vos demandes, qui y répond, et en combien de temps.</p>
             </li>
             <li>
@@ -660,7 +662,7 @@ export default function SystemeClient() {
             <li>
               <span className={s.num}>3</span>
               <b>La mise en place</b>
-              <p>Si le chiffre vous parle, je mets le système en place, puis je l&apos;accompagne chaque mois.</p>
+              <p>Si le chiffre vous parle, je mets le système en place. L&apos;abonnement mensuel reste votre choix.</p>
             </li>
           </ol>
         </div>
@@ -709,9 +711,10 @@ export default function SystemeClient() {
           <dl className={s.faq}>
             {[
               ["À qui s'adresse ce système ?", "Aux agences immobilières de 3 à 15 agents, partout en France, qui reçoivent des demandes par leur site et les portails."],
-              ["Que contient l'audit gratuit ?", "Un appel de 20 minutes, puis un point chiffré : votre temps de réponse, les demandes restées sans suite et les mandats manqués."],
+              ["Que contient l'audit gratuit ?", "Un appel de 30 minutes maximum, puis un point chiffré : votre temps de réponse, les demandes restées sans suite et les mandats manqués."],
               ["D'où viennent les demandes ?", "De votre site et des portails. Elles arrivent toutes au même endroit, avec un statut pour chacune."],
-              ["Que se passe-t-il chaque mois ?", "Le système tourne et je l'améliore : nouvelles automatisations, référencement local et un rapport avec vos demandes, rendez-vous, mandats et temps de réponse."],
+              ["L'abonnement est-il obligatoire ?", "Non, le système marche sans. Vous le prenez si vous voulez que je l'améliore chaque mois."],
+              ["Que contient l'abonnement ?", "Nouvelles automatisations, référencement local, 8 publications par mois pour vos réseaux sociaux (4 vidéos courtes et 4 carrousels) et un rapport avec vos demandes, rendez-vous, mandats et temps de réponse."],
               ["Les prix incluent-ils la TVA ?", "TVA non applicable, art. 293 B du CGI : le prix affiché est le prix payé."],
               ["Qui s'occupe de mon agence ?", "Moi, Denys Semanchuk, fondateur d'AI Operations Studio, basé à Soisy-sous-Montmorency (Val-d'Oise). Un seul interlocuteur du premier appel au suivi mensuel."],
             ].map(([q, a]) => (
@@ -730,7 +733,7 @@ export default function SystemeClient() {
             <h2 className={s.h2} id="h-audit">
               Combien de demandes votre agence perd-elle aujourd&apos;hui&nbsp;?
             </h2>
-            <p className={s.lede}>Audit offert : un appel de 20 minutes, puis un résultat chiffré pour votre agence.</p>
+            <p className={s.lede}>Audit offert : un appel de 30 minutes maximum, puis un résultat chiffré pour votre agence.</p>
           </div>
           <div className={s.auditBox}>
             <Link className={`${s.btn} ${s.btnLight}`} href="/contact">

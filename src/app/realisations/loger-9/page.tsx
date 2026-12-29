@@ -154,7 +154,7 @@ export default function Loger9Page() {
             <h2 className={s.h2} id="h-cta">
               Un site comme celui-ci pour votre agence&nbsp;?
             </h2>
-            <p>Audit gratuit : un appel de 20 minutes, puis un point chiffré sur les demandes de votre agence.</p>
+            <p>Audit gratuit : un appel de 30 minutes maximum, puis un point chiffré sur les demandes de votre agence.</p>
           </div>
           <div className={s.ctaBox}>
             <Link className={`${s.btn} ${s.btnLight}`} href="/contact">

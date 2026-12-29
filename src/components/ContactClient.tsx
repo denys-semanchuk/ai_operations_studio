@@ -207,7 +207,7 @@ export default function ContactClient() {
                       className="ct-select"
                     >
                       <option value="systeme">Système Lead → Mandat</option>
-                      <option value="accompagnement">Accompagnement mensuel</option>
+                      <option value="accompagnement">Abonnement mensuel</option>
                       <option value="audit">Audit gratuit</option>
                     </select>
                   </div>
