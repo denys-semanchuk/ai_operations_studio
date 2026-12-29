@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Outfit, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -11,23 +11,21 @@ import RouteProgress from "@/components/RouteProgress";
 import Analytics from "@/components/Analytics";
 import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 
-// Next.js optimized font loading — eliminates render-blocking @import.
-// Weight lists are pared down to what globals.css actually declares for
-// each family (verified via `document.fonts` across every route + a full
-// grep of every `font-weight` rule in globals.css) — Outfit is only ever
-// used at 600/700/800 (buttons, headings, one stat number), Plus Jakarta
-// Sans only at 400/500/600/700 (body text). Neither uses 300.
-const outfit = Outfit({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
+// The two fonts live in ./fonts (variable, latin) so the build never depends
+// on Google Fonts being reachable. Both are under the SIL Open Font License.
+const outfit = localFont({
+  src: "./fonts/outfit-latin.woff2",
+  weight: "100 900",
   display: "swap",
+  fallback: ["system-ui", "sans-serif"],
   variable: "--font-primary",
 });
 
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const plusJakarta = localFont({
+  src: "./fonts/plus-jakarta-sans-latin.woff2",
+  weight: "200 800",
   display: "swap",
+  fallback: ["system-ui", "sans-serif"],
   variable: "--font-secondary",
 });
 
@@ -96,7 +94,7 @@ const jsonLdLocalBusiness = {
   founder: { "@type": "Person", name: "Denys Semanchuk" },
   sameAs: ["https://www.linkedin.com/in/denys-semanchuk/"],
   priceRange: "€€",
-  openingHours: "Mo-Fr 09:00-18:00",
+  openingHours: "Mo-Fr 08:00-20:00",
   areaServed: { "@type": "Country", name: "France" },
 };
 

@@ -1,8 +1,7 @@
-/* Fonts loaded via next/font/google in layout.tsx — zero render-blocking */
+/* Fonts loaded via next/font/local in layout.tsx — zero render-blocking */
 
 :root {
-  --font-primary: 'Outfit', sans-serif;
-  --font-secondary: 'Plus Jakarta Sans', sans-serif;
+  /* --font-primary and --font-secondary are set by next/font in layout.tsx */
 
   --background: #03050c;
   --background-rgb: 3, 5, 12;

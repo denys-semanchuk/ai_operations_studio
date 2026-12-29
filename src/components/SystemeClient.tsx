@@ -713,7 +713,7 @@ export default function SystemeClient() {
               ["À qui s'adresse ce système ?", "Aux agences immobilières de 3 à 15 agents, partout en France, qui reçoivent des demandes par leur site et les portails."],
               ["Que contient l'audit gratuit ?", "Un appel de 30 minutes maximum, puis un point chiffré : votre temps de réponse, les demandes restées sans suite et les mandats manqués."],
               ["D'où viennent les demandes ?", "De votre site et des portails. Elles arrivent toutes au même endroit, avec un statut pour chacune."],
-              ["L'abonnement est-il obligatoire ?", "Non, le système marche sans. Vous le prenez si vous voulez que je l'améliore chaque mois."],
+              ["L'abonnement est-il obligatoire ?", "Non, le système marche sans. Vous le prenez si vous voulez que je l'améliore chaque mois. Les comptes (hébergement, SMS, IA) sont à votre nom et vous les payez directement."],
               ["Que contient l'abonnement ?", "Nouvelles automatisations, référencement local, 8 publications par mois pour vos réseaux sociaux (4 vidéos courtes et 4 carrousels) et un rapport avec vos demandes, rendez-vous, mandats et temps de réponse."],
               ["Les prix incluent-ils la TVA ?", "TVA non applicable, art. 293 B du CGI : le prix affiché est le prix payé."],
               ["Qui s'occupe de mon agence ?", "Moi, Denys Semanchuk, fondateur d'AI Operations Studio, basé à Soisy-sous-Montmorency (Val-d'Oise). Un seul interlocuteur du premier appel au suivi mensuel."],
