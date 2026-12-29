@@ -158,8 +158,10 @@ export default function RootLayout({
         {/* Background visual components */}
         <div className="bg-grid" aria-hidden="true" />
         <div className="bg-radial" aria-hidden="true" />
-        <div className="glow-orb glow-orb-primary" aria-hidden="true" />
-        <div className="glow-orb glow-orb-secondary" aria-hidden="true" />
+        <div className="glow-layer" aria-hidden="true">
+          <div className="glow-orb glow-orb-primary" />
+          <div className="glow-orb glow-orb-secondary" />
+        </div>
         
         <MotionProvider>
           <RouteProgress />

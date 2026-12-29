@@ -4,6 +4,10 @@ import { getClientIp, isRateLimited } from "@/lib/rateLimit";
 
 const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
 
+// Groq retire régulièrement des modèles : si le chat répond « problème
+// technique », vérifier d'abord https://console.groq.com/docs/deprecations
+const MODEL = "openai/gpt-oss-120b";
+
 const RATE_LIMIT = 15;
 const RATE_WINDOW_MS = 60 * 60 * 1000;
 
@@ -28,6 +32,7 @@ Règles :
 - Réponds TOUJOURS en français
 - Sois concis : 2-3 phrases maximum par réponse
 - Sois chaleureux et professionnel
+- Écris en texte simple, sans markdown (pas d'astérisques, de titres ni de tableaux)
 - Pour toute question complexe ou spécifique, invite à réserver un audit gratuit de 30 min via la page Contact`;
 
 export async function POST(req: NextRequest) {
@@ -47,18 +52,22 @@ export async function POST(req: NextRequest) {
     }
 
     const completion = await groq.chat.completions.create({
-      model: "llama-3.3-70b-versatile",
+      model: MODEL,
       messages: [
         { role: "system", content: SYSTEM_PROMPT },
         ...messages.slice(-8),
       ],
-      max_tokens: 200,
+      // Ce modèle réfléchit avant de répondre : la limite couvre les deux.
+      max_completion_tokens: 1000,
+      reasoning_effort: "low",
+      include_reasoning: false,
       temperature: 0.6,
     });
 
-    const reply = completion.choices[0]?.message?.content ?? "Désolé, une erreur s'est produite. Veuillez nous contacter directement.";
+    const reply = completion.choices[0]?.message?.content?.trim() || "Désolé, une erreur s'est produite. Veuillez nous contacter directement.";
     return NextResponse.json({ reply });
-  } catch {
+  } catch (error) {
+    console.error("Chat : échec de l'appel à Groq", error);
     return NextResponse.json(
       { reply: "Désolé, je rencontre un problème technique. Contactez-nous à aioperationsstudio@gmail.com !" },
       { status: 200 }

@@ -200,16 +200,23 @@ button, input, textarea, select {
 
 .bg-radial {
   position: fixed;
-  top: -10%;
-  left: -10%;
-  width: 120vw;
-  height: 120vh;
+  inset: 0;
   background: radial-gradient(
     circle at 50% 50%,
     rgba(79, 70, 229, 0.08) 0%,
-    rgba(14, 165, 233, 0.05) 30%,
-    rgba(3, 5, 12, 0) 70%
+    rgba(14, 165, 233, 0.05) 36%,
+    rgba(3, 5, 12, 0) 84%
   );
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Les halos dépassent de l'écran : ce calque les coupe. Sans lui, la page
+   devient plus large que le téléphone et le bouton du menu sort de l'écran. */
+.glow-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
   pointer-events: none;
   z-index: 0;
 }
