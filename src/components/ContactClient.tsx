@@ -1,10 +1,19 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { m, AnimatePresence } from "framer-motion";
 import { Mail, MapPin, Send, Zap, Plus, CheckCircle2, Calendar as CalendarIcon, Clock, Phone, Building2 } from "lucide-react";
 import TiltCard from "@/components/TiltCard";
 import { useHasMounted } from "@/lib/useHasMounted";
+
+function PrivacyNote() {
+  return (
+    <p className="ct-privacy">
+      Vos données servent seulement à vous répondre. <Link href="/mentions-legales#donnees">En savoir plus</Link>
+    </p>
+  );
+}
 
 export default function ContactClient() {
   const hasMounted = useHasMounted();
@@ -232,6 +241,7 @@ export default function ContactClient() {
                   <Send size={16} />
                   <span>{isSubmitting ? "Envoi en cours..." : "Envoyer ma demande d'audit"}</span>
                 </button>
+                <PrivacyNote />
               </form>
             )}
           </TiltCard>
@@ -333,13 +343,14 @@ export default function ContactClient() {
                     transition={{ duration: 0.2 }}
                   >
                     <p className="ct-tab-desc">
-                      Testez l&apos;insertion d&apos;un prospect dans notre CRM simulé.
+                      Testez l&apos;insertion d&apos;un prospect dans notre CRM simulé. Attention, l&apos;envoi est réel : je
+                      reçois le nom, le téléphone et la note, et je peux vous rappeler.
                     </p>
 
                     {quickLeadSubmitted ? (
                       <m.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="ct-quick-success">
                         <CheckCircle2 size={24} />
-                        <p>Lead inséré avec succès dans le CRM !</p>
+                        <p>Lead inséré ! Denys a aussi reçu vos coordonnées.</p>
                       </m.div>
                     ) : (
                       <form onSubmit={handleQuickLeadSubmit} className="ct-quick-form">
@@ -379,6 +390,7 @@ export default function ContactClient() {
                           <Plus size={16} />
                           <span>Insérer le Lead</span>
                         </button>
+                        <PrivacyNote />
                       </form>
                     )}
                   </m.div>

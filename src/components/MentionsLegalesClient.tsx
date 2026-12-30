@@ -42,21 +42,61 @@ export default function MentionsLegalesClient() {
           </p>
         </section>
 
-        <section className="ml-section">
-          <h2>5. Données personnelles & Cookies</h2>
+        <section className="ml-section" id="donnees">
+          <h2>5. Données personnelles et cookies</h2>
           <p>
-            Le site collecte uniquement les données que vous transmettez volontairement via le formulaire de contact
-            (nom, email, téléphone, message). Ces données sont utilisées exclusivement pour répondre à vos demandes
-            et ne sont pas cédées à des tiers.
+            Le responsable des données est Denys Semanchuk EI, joignable à{" "}
+            <a href="mailto:aioperationsstudio@gmail.com">aioperationsstudio@gmail.com</a>.
+          </p>
+          <p><strong>Ce que le site reçoit, et pourquoi</strong></p>
+          <ul>
+            <li>
+              <strong>Page Contact (formulaire et test du CRM) :</strong> nom, e-mail, téléphone, message et créneau choisi.
+              Ils servent à répondre à votre demande et à préparer un éventuel contrat (article 6.1.b du RGPD).
+              Le nom et l&apos;e-mail sont obligatoires dans le formulaire, le nom et le téléphone dans le test du CRM.
+            </li>
+            <li>
+              <strong>Chat :</strong> les messages que vous écrivez, pour vous répondre automatiquement grâce à une IA
+              (intérêt légitime, article 6.1.f). Le site ne les enregistre pas. N&apos;y écrivez rien de confidentiel.
+            </li>
+            <li>
+              <strong>Adresse IP :</strong> pour limiter les envois abusifs et protéger le site (intérêt légitime).
+            </li>
+            <li>
+              <strong>Mesure d&apos;audience :</strong> des statistiques anonymes et sans cookie (Vercel Web Analytics) et,
+              seulement si vous acceptez, Microsoft Clarity (consentement, article 6.1.a).
+            </li>
+          </ul>
+          <p><strong>Qui y a accès</strong></p>
+          <ul>
+            <li><strong>Denys Semanchuk</strong>, qui vous répond</li>
+            <li><strong>Resend</strong> : envoi des messages de la page Contact</li>
+            <li><strong>Google (Gmail)</strong> : boîte mail qui les reçoit</li>
+            <li><strong>Groq</strong> : réponses du chat</li>
+            <li><strong>Vercel</strong> : hébergement et statistiques</li>
+            <li><strong>Microsoft (Clarity)</strong> : seulement avec votre accord</li>
+          </ul>
+          <p>
+            Ces prestataires sont des sociétés américaines : vos données peuvent être traitées aux États-Unis. Ces transferts
+            s&apos;appuient sur les clauses contractuelles types de la Commission européenne ou sur le Data Privacy Framework.
+            Vos données ne sont ni vendues ni louées.
+          </p>
+          <p><strong>Combien de temps</strong></p>
+          <ul>
+            <li><strong>Demandes envoyées par la page Contact :</strong> 3 ans au maximum après votre dernier message</li>
+            <li><strong>Chat :</strong> pas de conservation par le site ; Groq peut garder les échanges jusqu&apos;à 30 jours</li>
+          </ul>
+          <p>
+            <strong>Vos droits :</strong> vous pouvez demander l&apos;accès à vos données, leur correction, leur suppression,
+            leur portabilité ou la limitation de leur usage, vous opposer à leur utilisation et retirer votre accord à tout
+            moment. Écrivez à <a href="mailto:aioperationsstudio@gmail.com">aioperationsstudio@gmail.com</a> : vous recevez une
+            réponse sous un mois. Vous pouvez aussi déposer une plainte auprès de la{" "}
+            <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener noreferrer">CNIL</a>.
           </p>
           <p>
-            Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés,
-            vous disposez d'un droit d'accès, de rectification et de suppression de vos données en contactant :
-            <a href="mailto:aioperationsstudio@gmail.com"> aioperationsstudio@gmail.com</a>.
-          </p>
-          <p>
-            Le site utilise des cookies techniques strictement nécessaires à son fonctionnement.
-            Aucun cookie publicitaire ou de tracking tiers n'est déposé sans votre consentement explicite.
+            <strong>Cookies :</strong> le site garde votre choix dans votre navigateur. Clarity ne dépose ses cookies que si vous
+            cliquez sur « Accepter ». Aucun cookie publicitaire n&apos;est déposé sans votre accord. Pour changer d&apos;avis, effacez les données du
+            site dans votre navigateur : le bandeau s&apos;affiche de nouveau.
           </p>
         </section>
 

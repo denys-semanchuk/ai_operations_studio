@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import AboutClient from "@/components/AboutClient";
 
-const title = "À propos | AI Operations Studio";
+const title = "À propos";
 const description = "Découvrez notre expertise en intégration d'intelligence artificielle, développement Next.js, bases de données Airtable et scénarios complexes n8n.";
 
 export const metadata: Metadata = {

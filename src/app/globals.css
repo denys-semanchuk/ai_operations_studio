@@ -592,6 +592,9 @@ button, input, textarea, select {
   gap: 0.5rem;
   margin-top: 0.75rem;
 }
+.ml-section ul + p {
+  margin-top: 1.25rem;
+}
 .ml-section li {
   font-size: 0.95rem;
   color: var(--text-muted);
@@ -1205,6 +1208,17 @@ button, input, textarea, select {
     .ct-console-body {
       padding: 1.75rem;
       min-height: 280px;
+    }
+    /* ─── Note données personnelles ─── */
+    .ct-privacy {
+      font-size: 0.8rem;
+      line-height: 1.5;
+      color: var(--text-muted);
+      margin-top: 0.75rem;
+    }
+    .ct-privacy a {
+      color: var(--secondary);
+      text-decoration: underline;
     }
     .ct-tab-desc {
       font-size: 0.85rem;

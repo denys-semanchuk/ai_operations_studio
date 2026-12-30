@@ -18,7 +18,7 @@ export async function generateMetadata({
   if (!post) return {};
 
   return {
-    title: `${post.title} | AI Operations Studio`,
+    title: post.title,
     description: post.excerpt,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: { title: post.title, description: post.excerpt, url: `/blog/${post.slug}`, type: "article" },

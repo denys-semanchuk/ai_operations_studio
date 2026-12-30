@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import RoiCalculator from "@/components/RoiClient";
 
-const title = "Simulateur ROI | AI Operations Studio";
+const title = "Simulateur ROI";
 const description = "Calculez le temps de travail et l'argent économisés mensuellement par votre agence immobilière en installant nos agents IA autonomes.";
 
 export const metadata: Metadata = {

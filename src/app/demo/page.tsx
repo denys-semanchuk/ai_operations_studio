@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import DemoSimulator from "@/components/DemoClient";
 
-const title = "Simulateur de Lead IA | AI Operations Studio";
+const title = "Simulateur de Lead IA";
 const description = "Testez notre simulateur d'agent conversationnel IA en temps réel. Découvrez comment n8n qualifie les prospects immobiliers et met à jour Airtable.";
 
 export const metadata: Metadata = {
