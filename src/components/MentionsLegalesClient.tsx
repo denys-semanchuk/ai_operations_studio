@@ -86,6 +86,35 @@ export default function MentionsLegalesClient() {
             <li><strong>Demandes envoyées par la page Contact :</strong> 3 ans au maximum après votre dernier message</li>
             <li><strong>Chat :</strong> pas de conservation par le site ; Groq peut garder les échanges jusqu&apos;à 30 jours</li>
           </ul>
+          <p id="prospection"><strong>Si vous avez reçu un premier e-mail de notre part (prospection)</strong></p>
+          <ul>
+            <li>
+              <strong>D&apos;où viennent vos coordonnées :</strong> de la fiche publique de votre entreprise, c&apos;est-à-dire son
+              site internet ou OpenStreetMap.
+            </li>
+            <li>
+              <strong>Ce qui est gardé :</strong> nom de l&apos;entreprise, adresse e-mail, téléphone, ville, site internet et nos
+              échanges.
+            </li>
+            <li>
+              <strong>Pourquoi :</strong> vous proposer nos services, en lien avec votre métier (intérêt légitime,
+              article 6.1.f). Une IA aide à lire votre page d&apos;accueil et à préparer l&apos;e-mail. Denys Semanchuk le relit
+              avant l&apos;envoi.
+            </li>
+            <li>
+              <strong>Qui y a accès :</strong> Denys Semanchuk, Infomaniak (boîte mail, en Suisse), Supabase (base de données),
+              Vercel (hébergement de l&apos;outil) et Anthropic (IA). Les trois derniers sont américains : les garanties
+              indiquées plus haut s&apos;appliquent aussi.
+            </li>
+            <li>
+              <strong>Combien de temps :</strong> 3 ans au maximum après le dernier échange, sauf si vous devenez client.
+            </li>
+            <li>
+              <strong>Pour ne plus rien recevoir :</strong> répondez « stop ». Plus aucun e-mail de prospection ne vous sera
+              envoyé : votre adresse est ajoutée à une liste de refus. Vous pouvez aussi demander la suppression de vos données à
+              l&apos;adresse ci-dessous.
+            </li>
+          </ul>
           <p>
             <strong>Vos droits :</strong> vous pouvez demander l&apos;accès à vos données, leur correction, leur suppression,
             leur portabilité ou la limitation de leur usage, vous opposer à leur utilisation et retirer votre accord à tout
